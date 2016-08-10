@@ -13,6 +13,11 @@
         - opener = urllib2.build_opener(handler)
         - urllib2.install_opener(opener)
         - urllib2.urlopen(url)
+- 网页解析器
+    - 正则表达式
+    - html.parser
+    - Beautiful Soup
+    - lxml
 
 - BeautifulSoup 使用方法
     - BeautifulSoup(html_doc, parser, from_encoding) 得到一个 BeautifulSoup 对象。
