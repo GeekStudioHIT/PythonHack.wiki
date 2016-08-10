@@ -13,4 +13,8 @@
         - opener = urllib2.build_opener(handler)
         - urllib2.install_opener(opener)
         - urllib2.urlopen(url)
+
+- BeautifulSoup 使用方法
+    - BeautifulSoup(html_doc, parser, from_encoding) 得到一个 BeautifulSoup 对象。
+    - find_all or find 方法
     
